@@ -241,7 +241,7 @@ void LogicalCameraPlugin::OnPostRender(){
 
         std::cmatch m;
 
-        // A scene copy for another robot prefixes its model names with "<robot>__" (e.g. mobipick2__klt_1, #226):
+        // A scene copy for another robot prefixes its model names with "<robot>__" (e.g. mobipick2__klt_1):
         // the object is the same class and instance as in the original scene, so drop the prefix.
         std::string model_name = logical_image.model(i).name();
         const size_t copy_sep = model_name.rfind("__");
