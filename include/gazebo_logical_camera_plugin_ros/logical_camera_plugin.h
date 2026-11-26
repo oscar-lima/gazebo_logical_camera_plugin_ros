@@ -63,6 +63,7 @@ private:
     // concurrently with the camera sensors rendering the scene (gzserver aborted in Ogre's AxisAlignedBox asserts).
     void OnPostRender();
     std::string frameID;
+    std::string cameraName;   // prefix of the occlusion parameters (resolved like the image topic, so per robot / per camera)
     sensors::LogicalCameraSensorPtr parentSensor;
     event::ConnectionPtr updateConnection;
     event::ConnectionPtr postRenderConnection;
